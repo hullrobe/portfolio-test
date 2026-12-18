@@ -88,7 +88,7 @@
   var SYSTEMS = {
     'sys-multi-agent': {
       org: 'Fatjo Ventures · 2025–Present',
-      title: 'Multi-Agent Orchestration & Evals',
+      title: 'Multi-Agent AI & Evaluation',
       summary:
         'I built a reasoning-supervisor harness with cross-model checks, trust scoring, and drift controls that runs across commercial and nonprofit operations.',
       caseId: 'case-multi-agent',
@@ -159,7 +159,7 @@
 
     'sys-doc-ai': {
       org: 'Amazon Web Services · Federal Financial & Fannie Mae · 2022–24',
-      title: 'Document Workflow Automation & Textract GA',
+      title: 'Fannie Mae Document AI & Amazon Textract',
       summary:
         'I used the Fannie Mae loan-packaging pilot to build Document Workflow Automation as a federal financial-regulator Mission Solution ($1B TAM), cleared an 85% competitive bake-off bar from below 85% to >85%, scaled to ~250K loan packages per day, and upstreamed native support into Amazon Textract GA.',
       caseId: 'case-doc-ai',
@@ -230,7 +230,7 @@
 
     'sys-mission-solutions': {
       org: 'Amazon Web Services · 2022–24',
-      title: 'AWS Mission Solutions & Financial ML',
+      title: 'AWS Mission Solutions ($132.98M Y1 ARR)',
       summary:
         'I originated AWS Mission Solutions around deployable AWS CDK outcome stacks, scaled a permanent 59-role Senior and Principal program to $132.98M in Year-1 ARR, and launched scarce-label anomaly ML.',
       caseId: 'case-mission-solutions',
@@ -298,7 +298,7 @@
 
     'sys-gdit-marketplace': {
       org: 'Amazon Web Services × GDIT · 2022',
-      title: 'GDIT Federal Private Marketplace',
+      title: 'GDIT Federal AWS Private Marketplace',
       summary:
         'I stepped into a year-old CEO-to-CEO launch commitment stalled on federal procurement and authorization blockers, realigned delivery via a working-backwards PRFAQ, and shipped three weeks early.',
       caseId: 'case-gdit-marketplace',
@@ -369,7 +369,7 @@
 
     'sys-data-argus': {
       org: 'Data Platforms & Exchange · AWS (2020–24) & Early Engineering',
-      title: 'Project ARGUS & Enterprise Data Platforms',
+      title: 'Enterprise Data Platforms & Project ARGUS',
       summary:
         'From federated data exchange on Project ARGUS to AWS-wide predictive search, regulatory ML pipelines, and production RDS and Redshift warehouses, my product work has been rooted in data systems.',
       caseId: 'case-data-argus',
@@ -446,7 +446,7 @@
 
     'sys-workday': {
       org: 'Workday · 2024–25',
-      title: 'Workday Cloud Co-Innovation & Data',
+      title: 'Workday Cloud Co-Innovation (AWS & GCP)',
       summary:
         'At Workday, I built global AWS and Google Cloud AI co-innovation from zero in a ~90% direct business, launched Buy with AWS, and championed governed zero-copy, bi-directional data access.',
       caseId: 'case-workday',
@@ -528,7 +528,7 @@
   var CASES = {
     'case-multi-agent': {
       breadcrumb: 'CHAPTER 01 / FATJO VENTURES & SECOND CHANCE HARVEST · 2025–PRESENT',
-      title: 'Keeping long-horizon multi-agent AI coherent, scored, and steerable',
+      title: 'Shipping reliable multi-agent AI with built-in evals and drift controls',
       role: 'Founder & Product Lead, Fatjo Ventures, LLC · Co-Founder & VP, Second Chance Harvest (501(c)(3))',
       metrics: [
         { value: '60h → 10h', label: 'SME task cycle (~83% cut)' },
@@ -566,7 +566,7 @@
 
     'case-doc-ai': {
       breadcrumb: 'CHAPTER 02 / FANNIE MAE DWA, >85% BAKE-OFF & TEXTRACT GA · 2022–2024',
-      title: 'From Fannie Mae pilot and >85% bake-off win to cross-enterprise scale and Textract GA',
+      title: 'Scaling Fannie Mae document AI past >85% accuracy to ~250K loans/day and Textract GA',
       role: 'Solution Team Lead · Amazon Web Services · Federal Financial & Fannie Mae',
       metrics: [
         { value: '>85% bar', label: 'Bake-off cleared (<85% start)' },
@@ -630,7 +630,7 @@
 
     'case-mission-solutions': {
       breadcrumb: 'CHAPTER 03 / AWS MISSION SOLUTIONS & MODULAR ML · 2022–2024',
-      title: 'Scaling a $132.98M modular product engine, scarce-label ML, and federal IPv6 policy',
+      title: 'Building AWS Mission Solutions to $132.98M Year-1 ARR and 59 funded roles',
       role: 'Single-Threaded Owner · Head of Technical Product Strategy (TPM II) & Strategic Transformation Lead, Amazon Web Services',
       metrics: [
         { value: '$132.98M', label: 'Y1 ARR · 137% of $97M' },
@@ -696,7 +696,7 @@
 
     'case-gdit-marketplace': {
       breadcrumb: 'CHAPTER 04 / AWS PRIVATE MARKETPLACE × GDIT · 2022',
-      title: 'Unblocking a stalled CEO-to-CEO AWS Private Marketplace launch three weeks early',
+      title: 'Unblocking a stalled GDIT Private Marketplace launch three weeks early',
       role: 'Strategy & Execution Lead · AWS Public Sector & Marketplace Strategic Initiatives, Amazon Web Services',
       metrics: [
         { value: '~5 mo', label: 'Build vs 8-mo floor' },
@@ -750,7 +750,7 @@
 
     'case-data-argus': {
       breadcrumb: 'CHAPTER 05 / PROJECT ARGUS & DATA PLATFORMS · 2020–2024',
-      title: 'Federated data exchange, AWS-wide predictive search, and regulated data pipelines',
+      title: 'Leading Project ARGUS and AWS-wide enterprise data platforms',
       role: 'Initiative Lead (Project ARGUS) · Product Owner (Project CLUE) · Technical Strategy & Early Data Engineering',
       metrics: [
         { value: 'ARGUS (AER207)', label: 'Feasibility to monetization' },
@@ -794,7 +794,7 @@
 
     'case-workday': {
       breadcrumb: 'CHAPTER 06 / WORKDAY CLOUD CO-INNOVATION · 2024–2025',
-      title: 'Building Workday’s 0→1 cloud AI co-innovation engine and championing governed zero-copy data',
+      title: 'Building Workday’s 0→1 AWS and Google Cloud co-innovation function',
       role: 'Head of Global Public Cloud Strategy & Product Co-innovation · Workday (June 2024 – March 2025)',
       metrics: [
         { value: 'AWS + GCP', label: 'Global cloud scope' },

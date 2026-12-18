@@ -1175,7 +1175,10 @@ summary {
 }
 
 .eval-suite__cmd {
+  font: var(--type-mono-label);
+  letter-spacing: var(--track-chrome);
   color: var(--c-teal-light);
+  text-transform: uppercase;
 }
 
 .eval-suite__header-right {
@@ -1319,16 +1322,25 @@ summary {
   min-width: 0;
 }
 
-.eval-slug {
-  font: var(--type-mono-code);
+.eval-title {
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 15px;
   line-height: 1.3;
-  color: var(--c-teal-pale);
-  overflow-wrap: anywhere;
+  color: var(--text-primary);
 }
 
-.eval-sub {
-  font: var(--type-body-xs);
+.eval-slug {
+  font: var(--type-mono-caption);
+  letter-spacing: var(--track-data);
+  line-height: 1.35;
   color: var(--text-muted);
+  overflow-wrap: anywhere;
+  transition: color var(--t-micro) var(--ease-out-expo);
+}
+
+.eval-trigger:hover .eval-slug {
+  color: var(--c-teal-light);
 }
 
 .eval-track {
@@ -1359,7 +1371,8 @@ summary {
 .eval-observed {
   font: var(--type-body-sm);
   font-variant-numeric: tabular-nums;
-  color: var(--text-body);
+  color: var(--text-primary);
+  opacity: 0.9;
 }
 
 .eval-status-cluster {
@@ -1586,10 +1599,26 @@ summary {
   gap: 10px;
 }
 
-.proof-repo-slug {
-  font: var(--type-mono-code);
+.proof-repo-title {
+  display: block;
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 14.5px;
   line-height: 1.35;
+  color: var(--text-primary);
+  transition: color var(--t-micro) var(--ease-out-expo);
+}
+
+.proof-repo-link:hover .proof-repo-title {
   color: var(--c-teal-pale);
+}
+
+.proof-repo-slug {
+  display: block;
+  margin-top: 3px;
+  font: var(--type-mono-caption);
+  line-height: 1.35;
+  color: var(--c-teal-light);
   overflow-wrap: anywhere;
 }
 
