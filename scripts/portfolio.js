@@ -87,71 +87,71 @@
 
   var SYSTEMS = {
     'sys-multi-agent': {
-      org: 'Fatjo Ventures · 2025–Present',
-      title: 'Multi-Agent AI & Evaluation',
+      org: 'Fatjo Ventures · Independent AI Build · 2025–Present',
+      title: 'Custom Multi-Agent Orchestration & Eval Harness',
       summary:
-        'I built a multi-agent AI system that encodes domain-expert judgment, preserves context across long runs, and lets non-technical operators steer workflows in plain English, backed by cross-model evals, trust scoring, and drift controls.',
+        'I designed and built a custom multi-agent AI harness from scratch, encoding domain-expert judgment into a staged, file-backed blackboard architecture that preserves context cohesion across long runs, enforces automated quality and citation gates, recovers cleanly from contradictions or drift, and lets non-technical operators steer deep workflows in plain English.',
       caseId: 'case-multi-agent',
       kpis: [
         { val: '60h → 10h', label: 'SME task cycle' },
-        { val: '5× sales', label: '6-mo client lift' },
-        { val: '150 lbs/$1', label: 'Food rescued' }
+        { val: 'V1 → V4', label: 'Custom harness build' },
+        { val: '150 lbs/$1', label: 'Food rescued · 2-person' }
       ],
       nodes: [
         {
           id: 'n1',
-          chip: '01 · Supervisor',
-          pill: '01 Supervisor',
-          text: 'I encoded domain-expert judgment in a reasoning supervisor backed by shared blackboard state, YAML/Markdown specifications, and structured I/O contracts.',
-          metric: '60h → 10h task time'
+          chip: '01 · Intent & Spec',
+          pill: '01 Intent',
+          text: 'Encodes domain-expert tacit judgment in YAML/Markdown specs and collects scope, depth, and source rules in plain English with a spartan confirmation gate, built so non-technical operators control the what and why while the orchestrator runs execution.',
+          metric: 'Plain-English control'
         },
         {
           id: 'n2',
-          chip: '02 · Model-Tier Router',
-          pill: '02 Router',
-          text: 'The workflow routes simpler subtasks to cheaper model tiers and reuses unchanged context to avoid redundant processing.',
-          metric: 'Qualitative cost control'
+          chip: '02 · Parallel Batches',
+          pill: '02 Batches',
+          text: 'Decomposes complex questions into simultaneous specialist subagent batches (Exploration, gap-directed Deep Dive, and Validation), dynamically spawning task-fit agents and matching simpler subtasks to lighter models while reusing unchanged context.',
+          metric: '3-batch parallel'
         },
         {
           id: 'n3',
-          chip: '03 · Cross-Model Judge',
-          pill: '03 Cross-Model Judge',
-          text: 'The evaluation layer combines multi-model adjudication, adversarial review, LLM-as-judge scoring, uncertainty signals, and output-level trustworthiness scoring.',
-          metric: 'Uncertainty-aware'
+          chip: '03 · Shared Blackboard',
+          pill: '03 Blackboard',
+          text: 'Preserves system cohesion across extended thinking runs via a file-backed blackboard (research_context, priority_queue, validation_queue) with atomic writes and hierarchical context layers so subagents can reason deeply without losing global alignment.',
+          metric: 'Long-run cohesion'
         },
         {
           id: 'n4',
-          chip: '04 · Drift & Context Gate',
-          pill: '04 Drift Gate',
-          text: 'Quantitative metrics track semantic drift and context-window loss across long runs and trigger failure-specific recovery paths.',
-          metric: 'Circuit-breaker gated'
+          chip: '04 · Eval & Recovery',
+          pill: '04 Eval Gate',
+          text: 'Enforces automated quality rubrics (source diversity, confidence calibration, contradiction risk), independent validation and mandatory citation subagents, and a circuit-breaker recovery decision tree routing contradictions, gaps, or timeouts to targeted specialist fixes.',
+          metric: 'Citation & drift gated'
         },
         {
           id: 'n5',
-          chip: '05 · Verified Output',
-          pill: '05 Verified Output',
-          text: 'The same harness powers commercial market intelligence, a Gemini Live API interviewer in production, and Second Chance Harvest logistics.',
-          metric: '5× sales · 10K meals'
+          chip: '05 · Live Deployments',
+          pill: '05 Deployed',
+          text: 'Custom-implemented across commercial market intelligence (compressing ~60-hour SME analyses to ~10 hours and helping an events client 5× sales), a daily-use Gemini Live API technical mentor, and Second Chance Harvest nonprofit logistics.',
+          metric: '60h → 10h · 150 lbs/$1'
         }
       ],
       renderSvg: function () {
         return (
-          '<svg class="arch-svg" viewBox="0 0 880 280" role="img" aria-label="Interactive multi-agent evaluation harness topology with five selectable nodes and drift recovery loop">' +
+          '<svg class="arch-svg" viewBox="0 0 880 280" role="img" aria-label="Interactive custom multi-agent orchestration and evaluation harness topology with file-backed blackboard and failure recovery loop">' +
           '<line x1="92" y1="24" x2="614" y2="24" stroke="var(--border-hairline-strong)" stroke-dasharray="3 5"/>' +
-          '<rect x="262" y="13" width="182" height="20" rx="5" fill="var(--surface-code)" stroke="var(--border-hairline)"/>' +
-          '<text x="353" y="26" text-anchor="middle" font-family="var(--font-mono)" font-size="9" letter-spacing="0.08em" fill="var(--text-muted)">SHARED BLACKBOARD STATE</text>' +
+          '<rect x="170" y="13" width="470" height="20" rx="5" fill="var(--surface-code)" stroke="var(--border-hairline)"/>' +
+          '<text x="405" y="26" text-anchor="middle" font-family="var(--font-mono)" font-size="8.5" letter-spacing="0.08em" fill="var(--text-muted)">FILE-BACKED BLACKBOARD · CONTEXT · PRIORITY QUEUE · VALIDATION QUEUE</text>' +
           buildEdge('n1', 'n2', 'M168 114 H190') +
           buildEdge('n2', 'n3', 'M342 114 H364') +
           buildEdge('n3', 'n4', 'M516 114 H538') +
           buildEdge('n4', 'n5', 'M690 114 H712') +
           buildEdge('n4', 'n1', 'M614 182 V238 H92 V182') +
-          '<rect x="234" y="227" width="238" height="22" rx="6" fill="var(--surface-code)" stroke="var(--border-active)"/>' +
-          '<text x="353" y="241" text-anchor="middle" font-family="var(--font-mono)" font-size="9" letter-spacing="0.08em" fill="var(--c-teal-light)">DRIFT RECOVERY · FAILURE RETRY</text>' +
-          buildStandardNode('n1', 16, 46, 152, 136, '01 · SUPERVISOR', 'Supervisor', 'Blackboard', 'YAML · typed I/O') +
-          buildStandardNode('n2', 190, 46, 152, 136, '02 · ROUTER', 'Model-Tier', 'Task-fit routing', 'Context reuse') +
-          buildStandardNode('n3', 364, 46, 152, 136, '03 · JUDGE', 'Cross-Model', 'Adjudication', 'Trust scoring') +
-          buildStandardNode('n4', 538, 46, 152, 136, '04 · GATE', 'Drift Gate', 'Context-loss', 'Circuit-breaker') +
-          buildStandardNode('n5', 712, 46, 152, 136, '05 · OUTPUT', 'Verified Ops', 'Plain-English UI', 'Live deployments') +
+          '<rect x="165" y="227" width="380" height="22" rx="6" fill="var(--surface-code)" stroke="var(--border-active)"/>' +
+          '<text x="355" y="241" text-anchor="middle" font-family="var(--font-mono)" font-size="8.5" letter-spacing="0.08em" fill="var(--c-teal-light)">FAILURE RECOVERY TREE · CONTRADICTION &amp; DRIFT RETRY</text>' +
+          buildStandardNode('n1', 16, 46, 152, 136, '01 · INTENT', 'NL Intake', 'Plain-English spec', 'Tacit rules · Confirm') +
+          buildStandardNode('n2', 190, 46, 152, 136, '02 · ORCHESTRATE', 'Parallel Batches', 'Explore → Deep dive', 'Dynamic subagents') +
+          buildStandardNode('n3', 364, 46, 152, 136, '03 · BLACKBOARD', 'Shared Context', 'Hierarchical state', 'Atomic · Priority Q') +
+          buildStandardNode('n4', 538, 46, 152, 136, '04 · EVAL & GATE', 'Quality & Recovery', 'Rubric · Citation', 'Failure-type tree') +
+          buildStandardNode('n5', 712, 46, 152, 136, '05 · DEPLOYED', 'Live Workflows', '60h → 10h SME', 'Commercial & SCH') +
           '</svg>'
         );
       }
@@ -369,7 +369,7 @@
 
     'sys-data-argus': {
       org: 'Data Platforms & Exchange · AWS (2020–24) & Early Engineering',
-      title: 'Enterprise Data Platforms & Project ARGUS',
+      title: 'AI Data Platforms & Project ARGUS',
       summary:
         'From AI-powered AWS-wide search on Project CLUE and federated data exchange on Project ARGUS to regulated financial ML pipelines and RDS/Redshift warehouses, my product work has been rooted in data and AI systems.',
       caseId: 'case-data-argus',
@@ -446,7 +446,7 @@
 
     'sys-workday': {
       org: 'Workday · 2024–25',
-      title: 'Workday Cloud Co-Innovation (AWS & GCP)',
+      title: 'Workday AI Co-Innovation (AWS & GCP)',
       summary:
         'At Workday, I built global AWS and Google Cloud Generative AI co-innovation from zero in a ~90% direct business, launched Buy with AWS, and championed governed zero-copy, bi-directional data access so developers and AI could build on trusted HR and finance data.',
       caseId: 'case-workday',
@@ -527,40 +527,40 @@
 
   var CASES = {
     'case-multi-agent': {
-      breadcrumb: 'CHAPTER 01 / FATJO VENTURES & SECOND CHANCE HARVEST · 2025–PRESENT',
-      title: 'Shipping reliable multi-agent AI with built-in evals and drift controls',
-      role: 'Founder & Product Lead, Fatjo Ventures, LLC · Co-Founder & VP, Second Chance Harvest (501(c)(3))',
+      breadcrumb: 'CHAPTER 01 / CUSTOM MULTI-AGENT AI SYSTEM · FATJO VENTURES · 2025–PRESENT',
+      title: 'Designing and building a custom multi-agent orchestration and evaluation harness',
+      role: 'Founder & Architect, Fatjo Ventures, LLC · Co-Founder & VP, Second Chance Harvest (501(c)(3))',
       metrics: [
         { value: '60h → 10h', label: 'SME task cycle (~83% cut)' },
-        { value: '5× sales', label: 'Client lift over 6 months' },
+        { value: 'V1 → V4', label: 'Staged to emergent harness' },
         { value: '150 lbs/$1', label: 'Food rescued (2-person team)' },
-        { value: '~3 mo early', label: '10,000-meal Y1 goal hit' }
+        { value: '10K+ meals', label: 'Y1 nonprofit goal hit early' }
       ],
       sections: [
         {
           id: 'ma-sec-1',
           nav: '01 Problem',
           index: '01 · PROBLEM',
-          title: 'Context loss, semantic drift, and non-technical steerability',
-          copy: 'Long-running multi-agent LLM workflows fail in production for two linked reasons: models lose context and drift off-task across multi-step runs, and domain operators without engineering backgrounds cannot inspect, steer, or trust intermediate state.'
+          title: 'System cohesion, tacit judgment, and plain-English steerability',
+          copy: 'Multi-agent LLM workflows break down in two predictable ways: agents lose system cohesion and drift off-objective across extended thinking sessions, and rigid prompt templates either over-constrain reasoning or require an engineer to babysit every run. Meanwhile, domain experts hold critical judgment in their heads (how to weigh sources, spot weak signals, and know when to dig deeper) that generic single-prompt tools miss. My goal was a harness that encodes that tacit judgment, holds context across long runs, and lets non-technical operators steer complex workflows in plain English.'
         },
         {
           id: 'ma-sec-2',
-          nav: '02 Harness & evals',
-          index: '02 · HARNESS & EVALS',
-          title: 'Shared blackboard, cross-model adjudication, and trustworthiness scoring',
-          copy: 'I built a reasoning supervisor harness backed by shared blackboard state, YAML/Markdown specifications, and strict typed I/O contracts. On top sits an evaluation layer combining multi-model adjudication, adversarial review, LLM-as-judge scoring, output-level trustworthiness scoring, and quantitative context-loss and semantic-drift gates with failure-specific recovery paths. Separately, qualitative inference efficiency controls (routing simpler subtasks to cheaper model tiers and reusing unchanged context) avoid brute-force compute spend.'
+          nav: '02 Architecture',
+          index: '02 · ARCHITECTURE',
+          title: 'File-backed blackboard, parallel batches, quality gates, and failure-recovery trees',
+          copy: 'I built the orchestration architecture from scratch across four iterations, evolving from a hand-authored 10-stage workflow (Understand, Confirm, Explore, Plan, Document, Validate, Parallel Batches, Synthesis, Gap Check, Final Report) into an emergent "stage, not a script" harness and a parallel Python API orchestrator. Parallel specialist batches coordinate through an atomic, file-backed blackboard (research_context, priority_queue, validation_queue) and hierarchical context layers so subagents can reason deeply without losing global alignment. Every batch passes through automated quality rubrics (source diversity, confidence calibration, evidence attribution, contradiction risk), independent validation and mandatory citation subagents, and a granular failure-recovery decision tree with circuit breakers that dispatches targeted recovery specialists instead of blind retries. Separately, qualitative cost hygiene matches simpler subtasks to lighter models and reuses unchanged context to avoid redundant processing.'
         },
         {
           id: 'ma-sec-3',
           nav: '03 Deployments',
           index: '03 · DEPLOYMENTS',
           title: 'Commercial intelligence, Gemini Live API mentor, and Second Chance Harvest',
-          copy: 'Commercial Market Intelligence: Compressed 60–100+ hour SME market research cycles to ~10 hours (~83% task-time reduction) behind a plain-English control surface, helping an events client 5× sales over six months. Gemini Live API Mentor: Built and shipped a real-time multimodal technical interviewer and training companion used in daily production. Second Chance Harvest (501(c)(3)): Applied the same logistics harness across grocers, farms, and distributors, with the two-person co-founding team rescuing ~150 lbs of food per $1 donated and reaching its 10,000-meal Year-1 goal ~3 months early through partnerships including Costco.'
+          copy: 'Commercial Market Intelligence: Custom-implemented the harness behind a plain-English control surface for B2B and events clients, compressing a ~60-hour SME research workflow into ~10 hours (~83% task-time reduction) and helping an events client 5× sales over six months. Gemini Live API Mentor: Built and shipped a real-time multimodal technical interviewer and coding companion during Gemini Live beta with emergent multilingual behavior. Second Chance Harvest (501(c)(3)): Applied the same orchestration backbone to nonprofit food-rescue logistics across grocers, farms, and distributors, where the two-person co-founding team rescues ~150 lbs of food per $1 donated and hit its 10,000-meal Year-1 goal months ahead of schedule through partnerships including Costco.'
         }
       ],
       attribution:
-        'Note on attribution · I architected and built the Fatjo Ventures orchestration, evaluation, and Gemini Live API systems; Second Chance Harvest milestones were delivered by the two-person co-founding team. Task-time compression (60h → 10h) is strictly decoupled from qualitative model-tier routing.',
+        'Note on attribution · Robert Hull architected and built the custom multi-agent research/orchestration harness, parallel orchestrator prototype, evaluation rubrics, and Gemini Live API mentor (later integrating the methodology with open-source crew tooling such as Firstmate for specific workflows). Second Chance Harvest outcomes were delivered by the two-person co-founding team. Task-time compression (~60h → ~10h for a single SME workflow) is strictly decoupled from qualitative model-tier routing and context reuse; no inference cost percentage or personal trading return is claimed.',
       links: []
     },
 
@@ -871,15 +871,15 @@
       subject: 'Resume Request: Cloud & Governed Data Platforms'
     },
     'forward-deployed': {
-      title: 'Forward-Deployed Leadership',
+      title: 'Forward-Deployed AI',
       summary:
-        'Customer-embedded 0→1 product and technical leadership turning ambiguous executive bets into working prototypes, builder orgs, and scale.',
+        'Customer-facing 0→1 IC and technical leadership track turning ambiguous executive bets into working AI prototypes, production systems, and real adoption.',
       highlights: [
         'Scaled AWS Mission Solutions to $132.98M Y1 net-new ARR (137% of $97M target), 59 permanent Senior and Principal roles, 7 of 8 hitting target ($3B+ TAM), and a $15M ARR lighthouse deal.',
         'Unblocked the stalled GDIT AWS Private Marketplace commitment in ~5 mo vs an 8-mo floor (shipped 3 weeks early, $2.3B TAM, #1 re:Invent session MKT203).',
-        'Co-founded Second Chance Harvest (501(c)(3)): two-person team rescues ~150 lbs/$1 and reached its 10,000-meal Year-1 goal ~3 months early.'
+        'Co-founded Second Chance Harvest (501(c)(3)): two-person team rescues ~150 lbs/$1 and reached its 10,000-meal Year-1 goal months early.'
       ],
-      subject: 'Resume Request: Forward-Deployed Leadership'
+      subject: 'Resume Request: Forward-Deployed AI'
     }
   };
 
@@ -983,10 +983,9 @@
         var centerDelta = rect.top + rect.height * 0.5 - vh * 0.5;
         var travel = Math.max(-1, Math.min(1, centerDelta / (vh * 0.65)));
         var focus = 1 - Math.abs(travel);
-        hammerSection.style.setProperty('--hammer-y', (travel * 22).toFixed(1) + 'px');
-        hammerSection.style.setProperty('--hammer-scale', (1.09 - focus * 0.04).toFixed(4));
-        hammerSection.style.setProperty('--hammer-callout-y', (travel * -12).toFixed(1) + 'px');
-        hammerSection.style.setProperty('--hammer-light', (0.35 + focus * 0.65).toFixed(3));
+        hammerSection.style.setProperty('--hammer-y', (travel * 16).toFixed(1) + 'px');
+        hammerSection.style.setProperty('--hammer-scale', (1.05 - focus * 0.035).toFixed(4));
+        hammerSection.style.setProperty('--hammer-light', (0.4 + focus * 0.6).toFixed(3));
       }
     }
   }
