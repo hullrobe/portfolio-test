@@ -1,0 +1,12 @@
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--surface-page);
+  color:var(--text-primary);
+  font-family:var(--font-body);
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--c-teal-light);text-decoration:none;transition:color var(--t-micro) ease}
+a:hover{color:var(--c-teal-pale)}
+::selection{background:var(--c-selection);color:var(--c-text)}
+*{text-wrap:pretty}

@@ -1,0 +1,64 @@
+:root{
+  /* Surfaces — navy ramp, darkest to lightest */
+  --c-bg-deep:#081220;
+  --c-bg:#0b1929;
+  --c-panel:#0f2033;
+  --c-panel-alt:#101f31;
+  --c-card:#132436;
+  --c-code:#0a1626;
+
+  /* Accent — teal ramp */
+  --c-teal-deep:#004a41;
+  --c-teal:#14b8a6;
+  --c-teal-hover:#2dd4bf;
+  --c-teal-light:#5fd8c6;
+  --c-teal-pale:#9ff2e4;
+  --c-teal-ink:#06201c;
+  --c-teal-well:#0f2e2b;
+  --c-teal-well-hover:#15413c;
+
+  /* Ink */
+  --c-text:#e6eef5;
+  --c-text-soft:#9fb3c8;
+  --c-text-muted:#8fa3b8;
+  --c-text-code:#a8bccd;
+
+  /* Hairlines — ink at low alpha, never a solid grey */
+  --c-line:rgba(230,238,245,.08);
+  --c-line-soft:rgba(230,238,245,.07);
+  --c-line-strong:rgba(230,238,245,.12);
+  --c-line-bright:rgba(230,238,245,.18);
+  --c-line-teal:rgba(20,184,166,.35);
+
+  /* Accent washes */
+  --c-teal-wash:rgba(20,184,166,.14);
+  --c-teal-ring:rgba(20,184,166,.22);
+  --c-teal-glow:rgba(20,184,166,.13);
+  --c-teal-glow-far:rgba(95,216,198,.06);
+  --c-selection:rgba(20,184,166,.40);
+
+  /* Glass fill stops */
+  --c-glass-a:rgba(19,36,54,.66);
+  --c-glass-b:rgba(13,27,44,.40);
+  --c-shadow-ink:rgba(2,8,18,.85);
+
+  /* Semantic aliases — reach for these first */
+  --surface-page:var(--c-bg-deep);
+  --surface-panel:var(--c-panel);
+  --surface-card:var(--c-card);
+  --surface-code:var(--c-code);
+  --text-primary:var(--c-text);
+  --text-body:var(--c-text-soft);
+  --text-muted:var(--c-text-muted);
+  --text-metric:var(--c-teal-light);
+  --text-label:var(--c-teal-pale);
+  --accent:var(--c-teal);
+  --accent-hover:var(--c-teal-hover);
+  --accent-ink:var(--c-teal-ink);
+  --accent-well:var(--c-teal-well);
+  --accent-well-hover:var(--c-teal-well-hover);
+  --border-hairline:var(--c-line);
+  --border-hairline-strong:var(--c-line-strong);
+  --border-active:var(--c-line-teal);
+}
+

@@ -1,0 +1,31 @@
+:root{
+  --radius-xs:6px;
+  --radius-sm:10px;
+  --radius-md:12px;
+  --radius-row:14px;
+  --radius-card:16px;
+  --radius-pill:999px;
+
+  --bevel-top:inset 0 1px 0 rgba(230,238,245,.10);
+  --bevel-top-bright:inset 0 1px 0 rgba(230,238,245,.16);
+  --bevel-top-soft:inset 0 1px 0 rgba(230,238,245,.08);
+
+  --shadow-card:0 32px 64px -32px var(--c-shadow-ink);
+  --shadow-card-hover:0 0 0 1px var(--c-teal-ring), 0 28px 72px -28px rgba(20,184,166,.20), var(--bevel-top-bright);
+  --shadow-lift-sm:0 0 0 1px var(--c-teal-ring), 0 18px 44px -18px rgba(20,184,166,.25);
+
+  /* Glass — three grades. Fill + blur always travel together. */
+  --glass-fill:linear-gradient(155deg, var(--c-glass-a), var(--c-glass-b));
+  --glass-fill-subtle:linear-gradient(155deg, rgba(19,36,54,.80), rgba(13,27,44,.60));
+  --glass-fill-frosted:linear-gradient(155deg, rgba(19,36,54,.50), rgba(13,27,44,.26));
+  --glass-blur:blur(16px) saturate(140%);
+  --glass-blur-subtle:blur(10px) saturate(115%);
+  --glass-blur-frosted:blur(26px) saturate(165%);
+  --glass-blur-row:blur(12px) saturate(130%);
+
+  /* The one page canvas: fixed, shared, never ends */
+  --canvas:radial-gradient(1100px 700px at 50% 26%, var(--c-teal-glow), transparent 62%),
+           radial-gradient(900px 640px at 82% 100%, var(--c-teal-glow-far), transparent 60%),
+           linear-gradient(var(--c-bg-deep), var(--c-bg) 45%, var(--c-bg-deep));
+  --canvas-grain-opacity:.035;
+}
