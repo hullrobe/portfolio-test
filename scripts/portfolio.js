@@ -159,14 +159,14 @@
 
     'sys-doc-ai': {
       org: 'Amazon Web Services · Federal Financial & Fannie Mae · 2022–24',
-      title: 'Fannie Mae Document AI & Amazon Textract',
+      title: 'Fannie Mae Document Automation & Amazon Textract',
       summary:
-        'I turned the Fannie Mae loan-packaging pilot into a federal Document AI product line ($1B TAM), lifted competitive bake-off accuracy from below 85% to >85%, scaled to ~250K loan packages per day, and upstreamed native support into Amazon Textract GA.',
+        'I turned the Fannie Mae loan-packaging pilot into a federal Intelligent Document Processing product line ($1B TAM), lifted competitive bake-off accuracy from below 85% to >85%, scaled to ~250K loan packages per day, and upstreamed native support into Amazon Textract.',
       caseId: 'case-doc-ai',
       kpis: [
         { val: '>85% bar', label: 'Bake-off cleared' },
         { val: '~250K/day', label: 'Loan packages' },
-        { val: '$1B TAM', label: 'DWA · Textract GA' }
+        { val: '$1B TAM', label: 'DWA · Native Textract' }
       ],
       nodes: [
         {
@@ -187,7 +187,7 @@
           id: 'n3',
           chip: '03 · >85% Bake-Off',
           pill: '03 >85% Bake-Off',
-          text: 'Entered a competitive cloud document AI bake-off requiring an 85% accuracy bar; both AWS and the competing solution began below 85%, and iterative OCR, NLP, confidence thresholds, and HITL feedback pushed accuracy past 85%.',
+          text: 'Entered a competitive cloud IDP bake-off requiring an 85% accuracy bar; both AWS and the competing solution began below 85%, and iterative OCR, NLP, confidence thresholds, and HITL feedback pushed accuracy past 85%.',
           metric: '<85% → >85% bar'
         },
         {
@@ -199,18 +199,18 @@
         },
         {
           id: 'n5',
-          chip: '05 · Textract GA',
-          pill: '05 Textract GA',
-          text: 'Partnered with the Amazon Textract service team to upstream native mortgage and loan-document support into Amazon Textract GA (AIM202), evolving into Enhanced Document Understanding (EDU) and AWS IDP guidance.',
-          metric: 'Amazon Textract GA'
+          chip: '05 · Native Textract',
+          pill: '05 Native Textract',
+          text: 'Partnered with the Amazon Textract service team to upstream native mortgage and loan-document support into Amazon Textract (AIM202), evolving into Enhanced Document Understanding (EDU) and AWS IDP guidance.',
+          metric: 'Native Textract feature'
         }
       ],
       renderSvg: function () {
         return (
-          '<svg class="arch-svg" viewBox="0 0 880 280" role="img" aria-label="Interactive Fannie Mae Document Workflow Automation progression from pilot and Mission Solution through the 85 percent bake-off to production and Textract GA">' +
+          '<svg class="arch-svg" viewBox="0 0 880 280" role="img" aria-label="Interactive Fannie Mae Document Workflow Automation progression from pilot and Mission Solution through the 85 percent bake-off to production and native Textract">' +
           '<line x1="92" y1="24" x2="788" y2="24" stroke="var(--border-hairline-strong)" stroke-dasharray="3 5"/>' +
           '<rect x="175" y="13" width="530" height="20" rx="5" fill="var(--surface-code)" stroke="var(--border-hairline)"/>' +
-          '<text x="440" y="26" text-anchor="middle" font-family="var(--font-mono)" font-size="8.5" letter-spacing="0.08em" fill="var(--text-muted)">DWA PROGRESSION · PILOT → MISSION SOLUTION → &gt;85% BAKE-OFF → PROD → TEXTRACT GA</text>' +
+          '<text x="440" y="26" text-anchor="middle" font-family="var(--font-mono)" font-size="8.5" letter-spacing="0.08em" fill="var(--text-muted)">DWA PROGRESSION · PILOT → MISSION SOLUTION → &gt;85% BAKE-OFF → PROD → NATIVE TEXTRACT</text>' +
           buildEdge('n1', 'n2', 'M168 114 H190') +
           buildEdge('n2', 'n3', 'M342 114 H364') +
           buildEdge('n3', 'n4', 'M516 114 H538') +
@@ -219,10 +219,10 @@
           '<rect x="260" y="227" width="360" height="22" rx="6" fill="var(--surface-code)" stroke="var(--border-active)"/>' +
           '<text x="440" y="241" text-anchor="middle" font-family="var(--font-mono)" font-size="8.5" letter-spacing="0.08em" fill="var(--c-teal-light)">SELECTIVE SPLIT · COMPREHEND · CONFIDENCE GATE · HITL</text>' +
           buildStandardNode('n1', 16, 46, 152, 136, '01 · PILOT', 'Pilot & Reg Need', 'Fannie Mae pilot', 'Federal financial') +
-          buildStandardNode('n2', 190, 46, 152, 136, '02 · SOLUTION', 'Mission Solution', 'Document AI · DWA', '$1B TAM · $15M ARR') +
+          buildStandardNode('n2', 190, 46, 152, 136, '02 · SOLUTION', 'Mission Solution', 'IDP · DWA', '$1B TAM · $15M ARR') +
           buildStandardNode('n3', 364, 46, 152, 136, '03 · BAKE-OFF', '>85% Bake-Off', 'Both started <85%', 'Lifted to >85%') +
           buildStandardNode('n4', 538, 46, 152, 136, '04 · PROD', 'Fannie Mae Scale', 'Cross-enterprise', '~250K pkgs/day') +
-          buildStandardNode('n5', 712, 46, 152, 136, '05 · CORE GA', 'Textract GA', 'Upstreamed native', 'EDU & IDP lineage') +
+          buildStandardNode('n5', 712, 46, 152, 136, '05 · UPSTREAM', 'Native Textract', 'Loan doc feature', 'EDU & IDP lineage') +
           '</svg>'
         );
       }
@@ -565,14 +565,14 @@
     },
 
     'case-doc-ai': {
-      breadcrumb: 'CHAPTER 02 / FANNIE MAE DWA, >85% BAKE-OFF & TEXTRACT GA · 2022–2024',
-      title: 'Scaling Fannie Mae document AI past 85% accuracy to ~250K loans/day and Textract GA',
+      breadcrumb: 'CHAPTER 02 / FANNIE MAE DWA, >85% BAKE-OFF & NATIVE TEXTRACT · 2022–2024',
+      title: 'Scaling Fannie Mae document automation past 85% accuracy to ~250K loans/day and native Textract',
       role: 'Solution Team Lead · Amazon Web Services · Federal Financial & Fannie Mae',
       metrics: [
         { value: '>85% bar', label: 'Bake-off cleared (<85% start)' },
         { value: '~250K/day', label: 'Loan packages in prod' },
         { value: '$1B TAM', label: 'Federal DWA Mission Solution' },
-        { value: 'Textract GA', label: 'Upstreamed native feature' }
+        { value: 'Native Textract', label: 'Upstreamed core feature' }
       ],
       sections: [
         {
@@ -587,14 +587,14 @@
           nav: '02 >85% Bake-Off',
           index: '02 · >85% BAKE-OFF & HITL',
           title: 'Clearing an 85% accuracy bar when both cloud stacks started below target',
-          copy: 'That Mission Solution enabled us to enter a competitive customer bake-off with an 85% accuracy threshold. Both AWS and the competing cloud document AI stack started below 85%. By tuning selective packet splitting, OCR and Comprehend annotation pipelines, confidence thresholds, and human-in-the-loop review, I lifted production accuracy past the 85% bar.'
+          copy: 'That Mission Solution enabled us to enter a competitive customer bake-off with an 85% accuracy threshold. Both AWS and the competing cloud IDP stack started below 85%. By tuning selective packet splitting, OCR and Comprehend annotation pipelines, confidence thresholds, and human-in-the-loop review, I lifted production accuracy past the 85% bar.'
         },
         {
           id: 'doc-sec-3',
-          nav: '03 Scale & GA',
-          index: '03 · PRODUCTION SCALE & GA',
-          title: 'Cross-enterprise Fannie Mae rollout and native Amazon Textract GA upstreaming',
-          copy: 'Following the bake-off, the solution moved into cross-enterprise production at Fannie Mae processing ~250K loan packages per day (AIM103). Working alongside the Amazon Textract service team, my Mission Solutions team upstreamed the reusable mortgage-document capability into native Amazon Textract GA support for loan and compensation documents (AIM202), later evolving into Enhanced Document Understanding (EDU) and AWS Intelligent Document Processing guidance.'
+          nav: '03 Scale & Textract',
+          index: '03 · PRODUCTION SCALE & UPSTREAMING',
+          title: 'Cross-enterprise Fannie Mae rollout and native Amazon Textract upstreaming',
+          copy: 'Following the bake-off, the solution moved into cross-enterprise production at Fannie Mae processing ~250K loan packages per day (AIM103). Working alongside the Amazon Textract service team, my Mission Solutions team upstreamed the reusable mortgage-document capability into native Amazon Textract support for loan and compensation documents (AIM202), later evolving into Enhanced Document Understanding (EDU) and AWS Intelligent Document Processing guidance.'
         }
       ],
       attribution:
@@ -607,7 +607,7 @@
         },
         {
           label: 'AIM202 Session (re:Invent 2022) · Automate mortgage document processing with AWS AI/ML',
-          meta: 'INCUBATED → TEXTRACT GA',
+          meta: 'INCUBATED → NATIVE TEXTRACT',
           url: 'https://www.youtube.com/watch?v=4lzLaG9OLzw'
         },
         {
@@ -851,10 +851,10 @@
     'frontier-ai': {
       title: 'AI Product & Evals',
       summary:
-        'Senior Product, Technical Leadership, and advisory track for AI systems, evaluation harnesses, high-volume Document AI, and scarce-label HITL pipelines.',
+        'Senior Product, Technical Leadership, and advisory track for AI systems, evaluation harnesses, high-volume Intelligent Document Processing, and scarce-label HITL pipelines.',
       highlights: [
         'Custom V1–V4 multi-agent AI & eval harness: file-backed blackboard, parallel specialist batches, automated quality rubrics, validation/citation gates, and failure-recovery trees (60h → 10h SME cycle).',
-        'Turned the Fannie Mae pilot into a $1B TAM Document AI product line, lifted bake-off accuracy from below 85% to >85%, scaled to ~250K pkgs/day, and upstreamed support into Amazon Textract GA.',
+        'Turned the Fannie Mae pilot into a $1B TAM IDP product line, lifted bake-off accuracy from below 85% to >85%, scaled to ~250K pkgs/day, and upstreamed support into native Amazon Textract.',
         'Designed scarce-label financial-regulator anomaly ML (SEC, FINRA, CFTC) with good-vs-bad HITL labeling and SageMaker Clarify SHAP, plus modular Payments Integrity ML adopted by CMS.'
       ],
       subject: 'Resume Request: AI Product & Evals Leadership'
