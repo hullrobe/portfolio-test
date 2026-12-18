@@ -90,7 +90,7 @@
       org: 'Fatjo Ventures · 2025–Present',
       title: 'Multi-Agent AI & Evaluation',
       summary:
-        'I built a reasoning-supervisor harness with cross-model checks, trust scoring, and drift controls that runs across commercial and nonprofit operations.',
+        'I built a multi-agent AI system that encodes domain-expert judgment, preserves context across long runs, and lets non-technical operators steer workflows in plain English, backed by cross-model evals, trust scoring, and drift controls.',
       caseId: 'case-multi-agent',
       kpis: [
         { val: '60h → 10h', label: 'SME task cycle' },
@@ -161,7 +161,7 @@
       org: 'Amazon Web Services · Federal Financial & Fannie Mae · 2022–24',
       title: 'Fannie Mae Document AI & Amazon Textract',
       summary:
-        'I used the Fannie Mae loan-packaging pilot to build Document Workflow Automation as a federal financial-regulator Mission Solution ($1B TAM), cleared an 85% competitive bake-off bar from below 85% to >85%, scaled to ~250K loan packages per day, and upstreamed native support into Amazon Textract GA.',
+        'I turned the Fannie Mae loan-packaging pilot into a federal Document AI product line ($1B TAM), lifted competitive bake-off accuracy from below 85% to >85%, scaled to ~250K loan packages per day, and upstreamed native support into Amazon Textract GA.',
       caseId: 'case-doc-ai',
       kpis: [
         { val: '>85% bar', label: 'Bake-off cleared' },
@@ -219,7 +219,7 @@
           '<rect x="260" y="227" width="360" height="22" rx="6" fill="var(--surface-code)" stroke="var(--border-active)"/>' +
           '<text x="440" y="241" text-anchor="middle" font-family="var(--font-mono)" font-size="8.5" letter-spacing="0.08em" fill="var(--c-teal-light)">SELECTIVE SPLIT · COMPREHEND · CONFIDENCE GATE · HITL</text>' +
           buildStandardNode('n1', 16, 46, 152, 136, '01 · PILOT', 'Pilot & Reg Need', 'Fannie Mae pilot', 'Federal financial') +
-          buildStandardNode('n2', 190, 46, 152, 136, '02 · SOLUTION', 'Mission Solution', 'AWS CDK · DWA', '$1B TAM · $15M ARR') +
+          buildStandardNode('n2', 190, 46, 152, 136, '02 · SOLUTION', 'Mission Solution', 'Document AI · DWA', '$1B TAM · $15M ARR') +
           buildStandardNode('n3', 364, 46, 152, 136, '03 · BAKE-OFF', '>85% Bake-Off', 'Both started <85%', 'Lifted to >85%') +
           buildStandardNode('n4', 538, 46, 152, 136, '04 · PROD', 'Fannie Mae Scale', 'Cross-enterprise', '~250K pkgs/day') +
           buildStandardNode('n5', 712, 46, 152, 136, '05 · CORE GA', 'Textract GA', 'Upstreamed native', 'EDU & IDP lineage') +
@@ -232,7 +232,7 @@
       org: 'Amazon Web Services · 2022–24',
       title: 'AWS Mission Solutions ($132.98M Y1 ARR)',
       summary:
-        'I originated AWS Mission Solutions around deployable AWS CDK outcome stacks, scaled a permanent 59-role Senior and Principal program to $132.98M in Year-1 ARR, and launched scarce-label anomaly ML.',
+        'I originated AWS Mission Solutions around repeatable, composable AI and cloud products, scaled a permanent 59-role Senior and Principal program to $132.98M in Year-1 ARR, and launched scarce-label financial ML.',
       caseId: 'case-mission-solutions',
       kpis: [
         { val: '$132.98M', label: 'Y1 ARR · 137%' },
@@ -242,9 +242,9 @@
       nodes: [
         {
           id: 'n1',
-          chip: '01 · Discovery & CDK',
-          pill: '01 Discovery & CDK',
-          text: 'After interviewing ten public-sector CTOs, I prototyped the first two modular AWS CDK outcome stacks hands-on and closed a $15M ARR lighthouse deal announced at re:Invent.',
+          chip: '01 · Product Wedge',
+          pill: '01 Product Wedge',
+          text: 'After interviewing ten public-sector CTOs, I rejected bespoke consulting tails, prototyped the first two modular solutions hands-on, and closed a $15M ARR lighthouse deal announced at re:Invent.',
           metric: '$15M ARR lighthouse'
         },
         {
@@ -286,7 +286,7 @@
           '<path d="M92 192 V234 H788 V192 M266 192 V234 M440 192 V234 M614 192 V234" fill="none" stroke="var(--border-hairline-strong)" stroke-dasharray="3 4"/>' +
           '<rect x="230" y="222" width="420" height="22" rx="6" fill="var(--surface-code)" stroke="var(--border-active)"/>' +
           '<text x="440" y="236" text-anchor="middle" font-family="var(--font-mono)" font-size="9" letter-spacing="0.08em" fill="var(--c-teal-light)">MODULAR OUTCOME COMPOSITION · 7 / 8 HIT TARGET · $3B+ TAM</text>' +
-          buildStandardNode('n1', 16, 44, 152, 148, '01 · CDK ENGINE', 'Discovery & CDK', '10 CTO interviews', '$15M lighthouse') +
+          buildStandardNode('n1', 16, 44, 152, 148, '01 · 0→1 ENGINE', 'Product Wedge', '10 CTO interviews', '$15M lighthouse') +
           buildStandardNode('n2', 190, 44, 152, 148, '02 · SURVEILLANCE', 'Surveillance ML', 'SEC · FINRA · CFTC', 'Good/bad HITL · SHAP') +
           buildStandardNode('n3', 364, 44, 152, 148, '03 · RISK & GNN', 'Payments ML', 'SageMaker · GNN', 'CMS adopted') +
           buildStandardNode('n4', 538, 44, 152, 148, '04 · ORG SCALE', '59-Role Program', 'Senior & Principal', '$132.98M (137%)') +
@@ -371,7 +371,7 @@
       org: 'Data Platforms & Exchange · AWS (2020–24) & Early Engineering',
       title: 'Enterprise Data Platforms & Project ARGUS',
       summary:
-        'From federated data exchange on Project ARGUS to AWS-wide predictive search, regulatory ML pipelines, and production RDS and Redshift warehouses, my product work has been rooted in data systems.',
+        'From AI-powered AWS-wide search on Project CLUE and federated data exchange on Project ARGUS to regulated financial ML pipelines and RDS/Redshift warehouses, my product work has been rooted in data and AI systems.',
       caseId: 'case-data-argus',
       kpis: [
         { val: 'ARGUS · AER207', label: 'Federated data exchange' },
@@ -448,7 +448,7 @@
       org: 'Workday · 2024–25',
       title: 'Workday Cloud Co-Innovation (AWS & GCP)',
       summary:
-        'At Workday, I built global AWS and Google Cloud AI co-innovation from zero in a ~90% direct business, launched Buy with AWS, and championed governed zero-copy, bi-directional data access.',
+        'At Workday, I built global AWS and Google Cloud Generative AI co-innovation from zero in a ~90% direct business, launched Buy with AWS, and championed governed zero-copy, bi-directional data access so developers and AI could build on trusted HR and finance data.',
       caseId: 'case-workday',
       kpis: [
         { val: 'AWS + GCP', label: 'Global cloud scope' },
@@ -641,9 +641,9 @@
       sections: [
         {
           id: 'ms-sec-1',
-          nav: '01 CDK Engine',
-          index: '01 · CDK ENGINE',
-          title: 'Turning field prototypes into buyers-not-builders AWS CDK stacks',
+          nav: '01 Product Engine',
+          index: '01 · PRODUCT ENGINE',
+          title: 'Turning field prototypes into repeatable modular AI and cloud products',
           copy: 'After interviewing ten public-sector CTOs and engineering heads, I rejected bespoke services tails and standardized on pre-built AWS CDK outcome stacks a customer’s own architect could deploy. I prototyped the first two solutions hands-on, ran CDK and CloudFormation workshops, wrote the technical SOP and SMGS go-to-market mechanism, and closed a $15M ARR lighthouse deal announced on stage at re:Invent.'
         },
         {
@@ -849,37 +849,37 @@
 
   var RESUME_TRACKS = {
     'frontier-ai': {
-      title: 'Frontier AI & Evals / SPL',
+      title: 'AI Product & Evals',
       summary:
-        'Data-centric AI operator for frontier labs, evaluation harnesses, scarce-label HITL pipelines, and Strategic Projects Lead roles.',
+        'Senior Product, Technical Leadership, and advisory track for AI systems, evaluation harnesses, high-volume Document AI, and scarce-label HITL pipelines.',
       highlights: [
-        'Uncertainty-aware multi-agent eval harness: shared blackboard, structured I/O, multi-model adjudication, adversarial review, LLM-as-judge, trust scoring, and drift/context gates.',
-        'Used the Fannie Mae pilot to build DWA ($1B TAM), lifted bake-off accuracy from below 85% to >85%, scaled to ~250K pkgs/day, and upstreamed support into Amazon Textract GA.',
+        'Uncertainty-aware multi-agent AI & eval harness: shared blackboard, structured I/O, multi-model adjudication, adversarial review, LLM-as-judge, trust scoring, and drift/context gates.',
+        'Turned the Fannie Mae pilot into a $1B TAM Document AI product line, lifted bake-off accuracy from below 85% to >85%, scaled to ~250K pkgs/day, and upstreamed support into Amazon Textract GA.',
         'Designed scarce-label financial-regulator anomaly ML (SEC, FINRA, CFTC) with good-vs-bad HITL labeling and SageMaker Clarify SHAP, plus modular Payments Integrity ML adopted by CMS.'
       ],
-      subject: 'Resume Request: Frontier AI, Evals & SPL'
+      subject: 'Resume Request: AI Product & Evals Leadership'
     },
     'cloud-data': {
       title: 'Cloud & Governed Data',
       summary:
-        'Staff+, Principal, and Director PM track for cloud platforms, data exchanges, governed enterprise data layers, and hyperscaler ecosystems.',
+        'Senior Product and Technical Leadership track for cloud platforms, data exchanges, governed enterprise data layers, and hyperscaler ecosystems.',
       highlights: [
-        'Led Project ARGUS (AER207 federated data exchange) and Project CLUE (cross-AWS predictive search), following AWS-wide regulatory pipelines and early RDS/Redshift ETL engineering.',
+        'Led Project ARGUS (AER207 federated data exchange) and Project CLUE (cross-AWS AI predictive search), following AWS-wide regulatory pipelines and early RDS/Redshift ETL engineering.',
         'Built Workday’s 0→1 global AWS and Google Cloud AI co-innovation function, scoped a nine-figure+ AWS SCA, and championed governed zero-copy, bi-directional data write ahead of Data Cloud.',
         'Owned 1–5 year technical strategy across a $3.4B AWS vertical and $1B+ AWS SCA partner portfolio, and co-designed IPv6-only VPC subnets and EC2 across two S-team Kingpin goals.'
       ],
       subject: 'Resume Request: Cloud & Governed Data Platforms'
     },
     'forward-deployed': {
-      title: '0→1 Forward-Deployed',
+      title: 'Forward-Deployed Leadership',
       summary:
-        'Customer-embedded 0→1 product leadership turning ambiguous executive bets into working prototypes, builder orgs, and scale.',
+        'Customer-embedded 0→1 product and technical leadership turning ambiguous executive bets into working prototypes, builder orgs, and scale.',
       highlights: [
         'Scaled AWS Mission Solutions to $132.98M Y1 net-new ARR (137% of $97M target), 59 permanent Senior and Principal roles, 7 of 8 hitting target ($3B+ TAM), and a $15M ARR lighthouse deal.',
         'Unblocked the stalled GDIT AWS Private Marketplace commitment in ~5 mo vs an 8-mo floor (shipped 3 weeks early, $2.3B TAM, #1 re:Invent session MKT203).',
         'Co-founded Second Chance Harvest (501(c)(3)): two-person team rescues ~150 lbs/$1 and reached its 10,000-meal Year-1 goal ~3 months early.'
       ],
-      subject: 'Resume Request: 0-to-1 Forward-Deployed Leadership'
+      subject: 'Resume Request: Forward-Deployed Leadership'
     }
   };
 
@@ -930,7 +930,7 @@
   var heroStage = document.querySelector('[data-hero-fade]');
   var scrollCue = document.querySelector('[data-cue]');
   var hammerSection = document.getElementById('hammer');
-  var hammerImg = document.querySelector('.hammer-media-img');
+  var hammerStage = document.querySelector('.hammer-stage');
 
   var scrollTicking = false;
   var vh = window.innerHeight || 900;
@@ -977,14 +977,82 @@
       }
     }
 
-    if (hammerSection && hammerImg && !prefersReducedMotion) {
+    if (hammerSection && !prefersReducedMotion) {
       var rect = hammerSection.getBoundingClientRect();
       if (rect.bottom > -40 && rect.top < vh + 40) {
-        var progress = (rect.top + rect.height * 0.5 - vh * 0.5) / (vh * 0.65);
-        var offset = Math.max(-12, Math.min(12, progress * 12));
-        hammerImg.style.setProperty('--hammer-y', offset.toFixed(1) + 'px');
+        var centerDelta = rect.top + rect.height * 0.5 - vh * 0.5;
+        var travel = Math.max(-1, Math.min(1, centerDelta / (vh * 0.65)));
+        var focus = 1 - Math.abs(travel);
+        hammerSection.style.setProperty('--hammer-y', (travel * 22).toFixed(1) + 'px');
+        hammerSection.style.setProperty('--hammer-scale', (1.09 - focus * 0.04).toFixed(4));
+        hammerSection.style.setProperty('--hammer-callout-y', (travel * -12).toFixed(1) + 'px');
+        hammerSection.style.setProperty('--hammer-light', (0.35 + focus * 0.65).toFixed(3));
       }
     }
+  }
+
+  /* Pointer-reactive specular sheen & 2D multi-plane depth on #hammer stage */
+  if (hammerStage && hasFinePointer && !prefersReducedMotion) {
+    var hTargetX = 0;
+    var hTargetY = 0;
+    var hCurX = 0;
+    var hCurY = 0;
+    var hPctX = 68;
+    var hPctY = 42;
+    var hTargetPctX = 68;
+    var hTargetPctY = 42;
+    var hRaf = null;
+
+    function tickHammerPointer() {
+      hCurX += (hTargetX - hCurX) * 0.14;
+      hCurY += (hTargetY - hCurY) * 0.14;
+      hPctX += (hTargetPctX - hPctX) * 0.14;
+      hPctY += (hTargetPctY - hPctY) * 0.14;
+
+      hammerStage.style.setProperty('--hx-off', hCurX.toFixed(3) + 'px');
+      hammerStage.style.setProperty('--hy-off', hCurY.toFixed(3) + 'px');
+      hammerStage.style.setProperty('--hx', hPctX.toFixed(2) + '%');
+      hammerStage.style.setProperty('--hy', hPctY.toFixed(2) + '%');
+
+      if (
+        Math.abs(hTargetX - hCurX) > 0.01 ||
+        Math.abs(hTargetY - hCurY) > 0.01 ||
+        Math.abs(hTargetPctX - hPctX) > 0.05 ||
+        Math.abs(hTargetPctY - hPctY) > 0.05
+      ) {
+        hRaf = requestAnimationFrame(tickHammerPointer);
+      } else {
+        hRaf = null;
+      }
+    }
+
+    hammerStage.addEventListener(
+      'pointermove',
+      function (e) {
+        var r = hammerStage.getBoundingClientRect();
+        if (!r.width || !r.height) return;
+        var nx = Math.max(-1, Math.min(1, ((e.clientX - r.left) / r.width) * 2 - 1));
+        var ny = Math.max(-1, Math.min(1, ((e.clientY - r.top) / r.height) * 2 - 1));
+        hTargetX = nx;
+        hTargetY = ny;
+        hTargetPctX = ((e.clientX - r.left) / r.width) * 100;
+        hTargetPctY = ((e.clientY - r.top) / r.height) * 100;
+        if (!hRaf) hRaf = requestAnimationFrame(tickHammerPointer);
+      },
+      { passive: true }
+    );
+
+    hammerStage.addEventListener(
+      'pointerleave',
+      function () {
+        hTargetX = 0;
+        hTargetY = 0;
+        hTargetPctX = 68;
+        hTargetPctY = 42;
+        if (!hRaf) hRaf = requestAnimationFrame(tickHammerPointer);
+      },
+      { passive: true }
+    );
   }
 
   window.addEventListener(
@@ -1247,21 +1315,15 @@
   setArchSystem('sys-multi-agent', false);
 
   /* -------------------------------------------------------------------------
-     8. HAMMER DIRECTIONAL SPLIT REVEAL (left/right glide as Hero dissolves)
+     8. HAMMER OPTICAL DEPTH REVEAL (class-driven vertical rise, hover-safe)
      ------------------------------------------------------------------------- */
   var revealEls = Array.from(document.querySelectorAll('[data-reveal]'));
   if (!prefersReducedMotion && 'IntersectionObserver' in window && revealEls.length) {
     var belowFold = revealEls.filter(function (el) {
       return el.getBoundingClientRect().top > window.innerHeight * 0.94;
     });
-    var directionalOffsets = {
-      left: 'translateX(-64px)',
-      right: 'translateX(64px)'
-    };
     belowFold.forEach(function (el) {
-      var from = el.getAttribute('data-reveal-from');
-      el.style.opacity = '0';
-      el.style.transform = directionalOffsets[from] || 'translateY(var(--reveal-offset))';
+      el.classList.add('is-reveal-pending');
     });
     var revealObserver = new IntersectionObserver(
       function (entries) {
@@ -1269,22 +1331,19 @@
           if (!entry.isIntersecting) return;
           var el = entry.target;
           var delay = Number(el.getAttribute('data-reveal')) || 0;
-          var isDirectional = el.hasAttribute('data-reveal-from');
-          el.style.transition = isDirectional
-            ? 'opacity 0.95s var(--ease-out-expo) ' +
-              delay +
-              'ms, transform 1.05s var(--ease-out-expo) ' +
-              delay +
-              'ms'
-            : 'opacity var(--t-reveal) var(--ease-out-expo) ' +
-              delay +
-              'ms, transform var(--t-reveal) var(--ease-out-expo) ' +
-              delay +
-              'ms';
+          el.style.transition =
+            'opacity var(--t-reveal) var(--ease-out-expo) ' +
+            delay +
+            'ms, transform var(--t-reveal) var(--ease-out-expo) ' +
+            delay +
+            'ms';
           requestAnimationFrame(function () {
-            el.style.opacity = '1';
-            el.style.transform = 'none';
+            el.classList.remove('is-reveal-pending');
+            el.classList.add('is-revealed');
           });
+          setTimeout(function () {
+            el.style.transition = '';
+          }, delay + 1100);
           revealObserver.unobserve(el);
         });
       },
@@ -1295,8 +1354,8 @@
     });
   } else {
     revealEls.forEach(function (el) {
-      el.style.opacity = '1';
-      el.style.transform = 'none';
+      el.classList.remove('is-reveal-pending');
+      el.classList.add('is-revealed');
     });
   }
 
