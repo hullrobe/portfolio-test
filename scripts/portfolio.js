@@ -130,7 +130,7 @@
           id: 'n5',
           chip: '05 · Live Deployments',
           pill: '05 Deployed',
-          text: 'Custom-implemented across commercial market intelligence (compressing ~60-hour SME analyses to ~10 hours and helping an events client grow from ~40 tickets to sold out in about a month), a daily-use Gemini Live API technical mentor, and Second Chance Harvest nonprofit logistics.',
+          text: 'Custom-implemented across commercial market intelligence (compressing ~60-hour SME analyses to ~10 hours and helping an events client grow sales 5× in six months), a daily-use Gemini Live API technical mentor, and Second Chance Harvest nonprofit logistics.',
           metric: '60h → 10h · 150 lbs/$1'
         }
       ],
@@ -556,7 +556,7 @@
           nav: '03 Deployments',
           index: '03 · DEPLOYMENTS',
           title: 'Commercial intelligence, Gemini Live API mentor, and Second Chance Harvest',
-          copy: 'Commercial Market Intelligence: Custom-implemented the harness behind a plain-English control surface for B2B and events clients, compressing a ~60-hour SME research workflow into ~10 hours (~83% task-time reduction) and helping an events client grow from ~40 tickets to sold out in about a month. Gemini Live API Mentor: Built and shipped a real-time multimodal technical interviewer and coding companion during Gemini Live beta with emergent multilingual behavior. Second Chance Harvest (501(c)(3)): Applied the same orchestration backbone to nonprofit food-rescue logistics across grocers, farms, and distributors, where the two-person co-founding team rescues ~150 lbs of food per $1 donated and hit its 10,000-meal Year-1 goal months ahead of schedule through retail and food-rescue partnerships.'
+          copy: 'Commercial Market Intelligence: Custom-implemented the harness behind a plain-English control surface for B2B and events clients, compressing a ~60-hour SME research workflow into ~10 hours (~83% task-time reduction) and helping an events client grow sales 5× in six months. Gemini Live API Mentor: Built and shipped a real-time multimodal technical interviewer and coding companion during Gemini Live beta with emergent multilingual behavior. Second Chance Harvest (501(c)(3)): Applied the same orchestration backbone to nonprofit food-rescue logistics across grocers, farms, and distributors, where the two-person co-founding team rescues ~150 lbs of food per $1 donated and hit its 10,000-meal Year-1 goal ~3 months early through partnerships including Costco.'
         }
       ],
       attribution:
@@ -877,7 +877,7 @@
       highlights: [
         'Scaled AWS Mission Solutions to $132.98M Y1 net-new ARR (137% of $97M target), 59 permanent Senior and Principal roles, 7 of 8 hitting target ($3B+ TAM), and a $15M ARR lighthouse deal.',
         'Unblocked the stalled GDIT AWS Private Marketplace commitment in ~5 mo vs an 8-mo floor (shipped 3 weeks early, $2.3B TAM, #1 re:Invent session MKT203).',
-        'Co-founded Second Chance Harvest (501(c)(3)): two-person team rescues ~150 lbs/$1 and reached its 10,000-meal Year-1 goal months early.'
+        'Co-founded Second Chance Harvest (501(c)(3)): two-person team rescues ~150 lbs/$1 and reached its 10,000-meal Year-1 goal ~3 months early.'
       ],
       subject: 'Resume Request: Forward-Deployed AI'
     }
