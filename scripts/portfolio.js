@@ -130,7 +130,7 @@
           id: 'n5',
           chip: '05 · Live Deployments',
           pill: '05 Deployed',
-          text: 'Custom-implemented across commercial market intelligence (compressing ~60-hour SME analyses to ~10 hours and helping an events client 5× sales), a daily-use Gemini Live API technical mentor, and Second Chance Harvest nonprofit logistics.',
+          text: 'Custom-implemented across commercial market intelligence (compressing ~60-hour SME analyses to ~10 hours and helping an events client grow from ~40 tickets to sold out in about a month), a daily-use Gemini Live API technical mentor, and Second Chance Harvest nonprofit logistics.',
           metric: '60h → 10h · 150 lbs/$1'
         }
       ],
@@ -187,7 +187,7 @@
           id: 'n3',
           chip: '03 · >85% Bake-Off',
           pill: '03 >85% Bake-Off',
-          text: 'Entered a competitive cloud document AI bake-off requiring an 85% accuracy bar; both AWS and the competing solution began below 85%, and iterative OCR, NLP, confidence thresholds, and HITL feedback pushed accuracy past >85%.',
+          text: 'Entered a competitive cloud document AI bake-off requiring an 85% accuracy bar; both AWS and the competing solution began below 85%, and iterative OCR, NLP, confidence thresholds, and HITL feedback pushed accuracy past 85%.',
           metric: '<85% → >85% bar'
         },
         {
@@ -556,17 +556,17 @@
           nav: '03 Deployments',
           index: '03 · DEPLOYMENTS',
           title: 'Commercial intelligence, Gemini Live API mentor, and Second Chance Harvest',
-          copy: 'Commercial Market Intelligence: Custom-implemented the harness behind a plain-English control surface for B2B and events clients, compressing a ~60-hour SME research workflow into ~10 hours (~83% task-time reduction) and helping an events client 5× sales over six months. Gemini Live API Mentor: Built and shipped a real-time multimodal technical interviewer and coding companion during Gemini Live beta with emergent multilingual behavior. Second Chance Harvest (501(c)(3)): Applied the same orchestration backbone to nonprofit food-rescue logistics across grocers, farms, and distributors, where the two-person co-founding team rescues ~150 lbs of food per $1 donated and hit its 10,000-meal Year-1 goal months ahead of schedule through partnerships including Costco.'
+          copy: 'Commercial Market Intelligence: Custom-implemented the harness behind a plain-English control surface for B2B and events clients, compressing a ~60-hour SME research workflow into ~10 hours (~83% task-time reduction) and helping an events client grow from ~40 tickets to sold out in about a month. Gemini Live API Mentor: Built and shipped a real-time multimodal technical interviewer and coding companion during Gemini Live beta with emergent multilingual behavior. Second Chance Harvest (501(c)(3)): Applied the same orchestration backbone to nonprofit food-rescue logistics across grocers, farms, and distributors, where the two-person co-founding team rescues ~150 lbs of food per $1 donated and hit its 10,000-meal Year-1 goal months ahead of schedule through retail and food-rescue partnerships.'
         }
       ],
       attribution:
-        'Note on attribution · Robert Hull architected and built the custom multi-agent research/orchestration harness, parallel orchestrator prototype, evaluation rubrics, and Gemini Live API mentor (later integrating the methodology with open-source crew tooling such as Firstmate for specific workflows). Second Chance Harvest outcomes were delivered by the two-person co-founding team. Task-time compression (~60h → ~10h for a single SME workflow) is strictly decoupled from qualitative model-tier routing and context reuse; no inference cost percentage or personal trading return is claimed.',
+        'Note on attribution · Robert Hull architected and built the custom multi-agent research/orchestration harness, parallel orchestrator prototype, evaluation rubrics, and Gemini Live API mentor (later integrating the methodology with open-source crew tooling such as Firstmate for specific workflows). Second Chance Harvest outcomes were delivered by the two-person co-founding team. Task-time compression (~60h → ~10h for a single SME workflow) is strictly scoped to human task time; model-tier routing and context reuse are architectural practices without a claimed inference-cost percentage.',
       links: []
     },
 
     'case-doc-ai': {
       breadcrumb: 'CHAPTER 02 / FANNIE MAE DWA, >85% BAKE-OFF & TEXTRACT GA · 2022–2024',
-      title: 'Scaling Fannie Mae document AI past >85% accuracy to ~250K loans/day and Textract GA',
+      title: 'Scaling Fannie Mae document AI past 85% accuracy to ~250K loans/day and Textract GA',
       role: 'Solution Team Lead · Amazon Web Services · Federal Financial & Fannie Mae',
       metrics: [
         { value: '>85% bar', label: 'Bake-off cleared (<85% start)' },
@@ -587,7 +587,7 @@
           nav: '02 >85% Bake-Off',
           index: '02 · >85% BAKE-OFF & HITL',
           title: 'Clearing an 85% accuracy bar when both cloud stacks started below target',
-          copy: 'That Mission Solution enabled us to enter a competitive customer bake-off with an 85% accuracy threshold. Both AWS and the competing cloud document AI stack started below 85%. By tuning selective packet splitting, OCR and Comprehend annotation pipelines, confidence thresholds, and human-in-the-loop review, I lifted production accuracy past the >85% bar.'
+          copy: 'That Mission Solution enabled us to enter a competitive customer bake-off with an 85% accuracy threshold. Both AWS and the competing cloud document AI stack started below 85%. By tuning selective packet splitting, OCR and Comprehend annotation pipelines, confidence thresholds, and human-in-the-loop review, I lifted production accuracy past the 85% bar.'
         },
         {
           id: 'doc-sec-3',
@@ -795,7 +795,7 @@
     'case-workday': {
       breadcrumb: 'CHAPTER 06 / WORKDAY CLOUD CO-INNOVATION · 2024–2025',
       title: 'Building Workday’s 0→1 AWS and Google Cloud co-innovation function',
-      role: 'Head of Global Public Cloud Strategy & Product Co-innovation · Workday (June 2024 – March 2025)',
+      role: 'Head of Global Public Cloud Strategy & Product Co-Innovation · Workday (June 2024 – March 2025)',
       metrics: [
         { value: 'AWS + GCP', label: 'Global cloud scope' },
         { value: '~90% direct', label: 'Partner org from zero' },
@@ -853,7 +853,7 @@
       summary:
         'Senior Product, Technical Leadership, and advisory track for AI systems, evaluation harnesses, high-volume Document AI, and scarce-label HITL pipelines.',
       highlights: [
-        'Uncertainty-aware multi-agent AI & eval harness: shared blackboard, structured I/O, multi-model adjudication, adversarial review, LLM-as-judge, trust scoring, and drift/context gates.',
+        'Custom V1–V4 multi-agent AI & eval harness: file-backed blackboard, parallel specialist batches, automated quality rubrics, validation/citation gates, and failure-recovery trees (60h → 10h SME cycle).',
         'Turned the Fannie Mae pilot into a $1B TAM Document AI product line, lifted bake-off accuracy from below 85% to >85%, scaled to ~250K pkgs/day, and upstreamed support into Amazon Textract GA.',
         'Designed scarce-label financial-regulator anomaly ML (SEC, FINRA, CFTC) with good-vs-bad HITL labeling and SageMaker Clarify SHAP, plus modular Payments Integrity ML adopted by CMS.'
       ],
@@ -953,19 +953,13 @@
     }
 
     if (heroStage && heroSection) {
-      if (prefersReducedMotion) {
+      if (prefersReducedMotion || vw < 901) {
         heroStage.style.opacity = '1';
         heroStage.style.transform = 'none';
         heroStage.style.filter = 'none';
         if (scrollCue) scrollCue.style.opacity = '1';
       } else {
-        var p = 0;
-        if (vw >= 901) {
-          p = Math.min(Math.max(y / (vh * 0.72), 0), 1);
-        } else {
-          var fadeStart = Math.max(heroHeight - vh * 0.85, 0);
-          p = Math.min(Math.max((y - fadeStart) / (vh * 0.65), 0), 1);
-        }
+        var p = Math.min(Math.max(y / (vh * 0.72), 0), 1);
         heroStage.style.opacity = String(1 - p);
         heroStage.style.transform =
           'translateY(' + (-36 * p).toFixed(1) + 'px) scale(' + (1 - 0.035 * p).toFixed(4) + ')';
