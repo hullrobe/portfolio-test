@@ -960,17 +960,17 @@
         if (scrollCue) scrollCue.style.opacity = '1';
       } else {
         var p = 0;
-        if (vw >= 768) {
-          p = Math.min(Math.max(y / (vh * 0.78), 0), 1);
+        if (vw >= 901) {
+          p = Math.min(Math.max(y / (vh * 0.72), 0), 1);
         } else {
           var fadeStart = Math.max(heroHeight - vh * 0.85, 0);
           p = Math.min(Math.max((y - fadeStart) / (vh * 0.65), 0), 1);
         }
         heroStage.style.opacity = String(1 - p);
         heroStage.style.transform =
-          'translateY(' + (-54 * p).toFixed(1) + 'px) scale(' + (1 - 0.045 * p).toFixed(4) + ')';
+          'translateY(' + (-36 * p).toFixed(1) + 'px) scale(' + (1 - 0.035 * p).toFixed(4) + ')';
         heroStage.style.filter =
-          hasFinePointer && p > 0.02 ? 'blur(' + (4 * p).toFixed(2) + 'px)' : 'none';
+          hasFinePointer && p > 0.02 ? 'blur(' + (3.5 * p).toFixed(2) + 'px)' : 'none';
         if (scrollCue) {
           scrollCue.style.opacity = String(Math.max(1 - p * 2.5, 0));
         }
@@ -983,8 +983,8 @@
         var centerDelta = rect.top + rect.height * 0.5 - vh * 0.5;
         var travel = Math.max(-1, Math.min(1, centerDelta / (vh * 0.65)));
         var focus = 1 - Math.abs(travel);
-        hammerSection.style.setProperty('--hammer-y', (travel * 16).toFixed(1) + 'px');
-        hammerSection.style.setProperty('--hammer-scale', (1.05 - focus * 0.035).toFixed(4));
+        hammerSection.style.setProperty('--hammer-y', (travel * 10).toFixed(1) + 'px');
+        hammerSection.style.setProperty('--hammer-scale', (1.028 - focus * 0.022).toFixed(4));
         hammerSection.style.setProperty('--hammer-light', (0.4 + focus * 0.6).toFixed(3));
       }
     }
@@ -1346,7 +1346,7 @@
           revealObserver.unobserve(el);
         });
       },
-      { threshold: 0.08, rootMargin: '0px 0px -4% 0px' }
+      { threshold: 0.14, rootMargin: '0px 0px -8% 0px' }
     );
     belowFold.forEach(function (el) {
       revealObserver.observe(el);
