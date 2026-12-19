@@ -159,7 +159,7 @@
 
     'sys-doc-ai': {
       org: 'Amazon Web Services · Federal Financial & Fannie Mae · 2022–24',
-      title: 'Fannie Mae Document Automation & Amazon Textract',
+      title: 'Fannie Mae AI Document Automation & Amazon Textract',
       summary:
         'I turned the Fannie Mae loan-packaging pilot into a federal Intelligent Document Processing product line ($1B TAM), lifted competitive bake-off accuracy from below 85% to >85%, scaled to ~250K loan packages per day, and upstreamed native support into Amazon Textract.',
       caseId: 'case-doc-ai',
@@ -566,7 +566,7 @@
 
     'case-doc-ai': {
       breadcrumb: 'CHAPTER 02 / FANNIE MAE DWA, >85% BAKE-OFF & NATIVE TEXTRACT · 2022–2024',
-      title: 'Scaling Fannie Mae document automation past 85% accuracy to ~250K loans/day and native Textract',
+      title: 'Scaling Fannie Mae AI document automation past 85% accuracy to ~250K loans/day and native Textract',
       role: 'Solution Team Lead · Amazon Web Services · Federal Financial & Fannie Mae',
       metrics: [
         { value: '>85% bar', label: 'Bake-off cleared (<85% start)' },
@@ -944,6 +944,11 @@
     updateScrollEffects();
   }
 
+  function smoothstep(t) {
+    var c = Math.min(Math.max(t, 0), 1);
+    return c * c * (3 - 2 * c);
+  }
+
   function updateScrollEffects() {
     scrollTicking = false;
     var y = window.scrollY || window.pageYOffset;
@@ -959,27 +964,47 @@
         heroStage.style.filter = 'none';
         if (scrollCue) scrollCue.style.opacity = '1';
       } else {
-        var p = Math.min(Math.max(y / (vh * 0.72), 0), 1);
-        heroStage.style.opacity = String(1 - p);
+        var rawP = (y - vh * 0.06) / (vh * 0.40);
+        var p = smoothstep(rawP);
+        heroStage.style.opacity = String((1 - p).toFixed(4));
         heroStage.style.transform =
-          'translateY(' + (-36 * p).toFixed(1) + 'px) scale(' + (1 - 0.035 * p).toFixed(4) + ')';
-        heroStage.style.filter =
-          hasFinePointer && p > 0.02 ? 'blur(' + (3.5 * p).toFixed(2) + 'px)' : 'none';
+          'translate3d(0, ' + (-22 * p).toFixed(1) + 'px, 0) scale(' + (1 - 0.032 * p).toFixed(4) + ')';
+        heroStage.style.filter = 'none';
         if (scrollCue) {
-          scrollCue.style.opacity = String(Math.max(1 - p * 2.5, 0));
+          var cueP = smoothstep(y / (vh * 0.22));
+          scrollCue.style.opacity = String((1 - cueP).toFixed(4));
         }
       }
     }
 
-    if (hammerSection && !prefersReducedMotion) {
-      var rect = hammerSection.getBoundingClientRect();
-      if (rect.bottom > -40 && rect.top < vh + 40) {
-        var centerDelta = rect.top + rect.height * 0.5 - vh * 0.5;
-        var travel = Math.max(-1, Math.min(1, centerDelta / (vh * 0.65)));
-        var focus = 1 - Math.abs(travel);
-        hammerSection.style.setProperty('--hammer-y', (travel * 10).toFixed(1) + 'px');
-        hammerSection.style.setProperty('--hammer-scale', (1.028 - focus * 0.022).toFixed(4));
-        hammerSection.style.setProperty('--hammer-light', (0.4 + focus * 0.6).toFixed(3));
+    if (hammerSection) {
+      if (prefersReducedMotion || vw < 901) {
+        hammerSection.style.setProperty('--hammer-y', '0px');
+        hammerSection.style.setProperty('--hammer-scale', '1');
+        hammerSection.style.setProperty('--hammer-light', '0.85');
+        hammerSection.style.setProperty('--hammer-card-opacity', '1');
+        hammerSection.style.setProperty('--hammer-card-y', '0px');
+        hammerSection.style.setProperty('--hammer-card-scale', '1');
+        hammerSection.style.setProperty('--hammer-copy-opacity', '1');
+        hammerSection.style.setProperty('--hammer-copy-y', '0px');
+      } else {
+        var rect = hammerSection.getBoundingClientRect();
+        var cardT = smoothstep((vh * 0.96 - rect.top) / (vh * 0.62));
+        var copyT = smoothstep((vh * 0.88 - rect.top) / (vh * 0.56));
+        hammerSection.style.setProperty('--hammer-card-opacity', cardT.toFixed(4));
+        hammerSection.style.setProperty('--hammer-card-y', ((1 - cardT) * 40).toFixed(1) + 'px');
+        hammerSection.style.setProperty('--hammer-card-scale', (0.965 + 0.035 * cardT).toFixed(4));
+        hammerSection.style.setProperty('--hammer-copy-opacity', copyT.toFixed(4));
+        hammerSection.style.setProperty('--hammer-copy-y', ((1 - copyT) * 28).toFixed(1) + 'px');
+
+        if (rect.bottom > -40 && rect.top < vh + 40) {
+          var centerDelta = rect.top + rect.height * 0.5 - vh * 0.5;
+          var travel = Math.max(-1, Math.min(1, centerDelta / (vh * 0.65)));
+          var focus = 1 - Math.abs(travel);
+          hammerSection.style.setProperty('--hammer-y', (travel * 8).toFixed(1) + 'px');
+          hammerSection.style.setProperty('--hammer-scale', (1.024 - focus * 0.018).toFixed(4));
+          hammerSection.style.setProperty('--hammer-light', (0.35 + focus * 0.65).toFixed(3));
+        }
       }
     }
   }

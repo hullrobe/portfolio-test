@@ -133,6 +133,11 @@ summary {
     --hammer-scale: 1;
     --hammer-callout-y: 0px;
     --hammer-light: 0.85;
+    --hammer-copy-opacity: 1;
+    --hammer-copy-y: 0px;
+    --hammer-card-opacity: 1;
+    --hammer-card-y: 0px;
+    --hammer-card-scale: 1;
   }
 }
 
@@ -439,7 +444,7 @@ summary {
 /* ACT 1: KINETIC HERO (M0 Bare Type + Interactive Product Spec Datasheet) */
 .hero-section {
   position: relative;
-  min-height: 136vh;
+  min-height: 128vh;
   display: block;
   padding: 0 var(--gutter);
 }
@@ -1105,7 +1110,7 @@ summary {
   min-height: clamp(640px, 82vh, 860px);
   display: flex;
   align-items: center;
-  padding: clamp(92px, 11vh, 140px) var(--gutter) clamp(48px, 6vh, 80px);
+  padding: clamp(52px, 6.5vh, 88px) var(--gutter) clamp(48px, 6vh, 80px);
   overflow-x: clip;
   scroll-margin-top: 88px;
 }
@@ -1123,6 +1128,9 @@ summary {
   flex-direction: column;
   gap: 16px;
   min-width: 0;
+  opacity: var(--hammer-copy-opacity, 1);
+  transform: translate3d(0, var(--hammer-copy-y, 0px), 0);
+  will-change: transform, opacity;
 }
 
 .hammer-accent-rule {
@@ -1174,6 +1182,9 @@ summary {
   position: relative;
   margin: 0;
   min-width: 0;
+  opacity: var(--hammer-card-opacity, 1);
+  transform: translate3d(0, var(--hammer-card-y, 0px), 0) scale(var(--hammer-card-scale, 1));
+  will-change: transform, opacity;
 }
 
 .hammer-stage__glow {
@@ -2513,6 +2524,16 @@ dialog.contact-modal {
 
   .hammer-section {
     min-height: auto;
+    --hammer-copy-opacity: 1;
+    --hammer-copy-y: 0px;
+    --hammer-card-opacity: 1;
+    --hammer-card-y: 0px;
+    --hammer-card-scale: 1;
+  }
+
+  .hammer-editorial,
+  .hammer-stage {
+    will-change: auto;
   }
 
   .scroll-cue {
@@ -2831,6 +2852,11 @@ dialog.contact-modal {
     --hammer-scale: 1;
     --hammer-callout-y: 0px;
     --hammer-light: 0.85;
+    --hammer-copy-opacity: 1;
+    --hammer-copy-y: 0px;
+    --hammer-card-opacity: 1;
+    --hammer-card-y: 0px;
+    --hammer-card-scale: 1;
   }
 
   .arch-edge__pulse,
