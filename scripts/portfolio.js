@@ -488,7 +488,7 @@
           id: 'n5',
           chip: '05 · Bi-Directional Write',
           pill: '05 Bi-Dir Write',
-          text: 'During my 2024–2025 tenure, I fought bi-directional data write into the AWS SCA ahead of Workday’s September 2025 Rising preview and June 2026 Workday Data Cloud launch with AWS.',
+          text: 'During my 2024–2025 tenure at Workday, I fought bi-directional data write into the AWS SCA ahead of Workday’s September 2025 Rising preview and June 2026 Workday Data Cloud launch with AWS.',
           metric: '2024–25 SCA scope'
         }
       ],
@@ -822,7 +822,7 @@
           nav: '03 Zero-Copy Data',
           index: '03 · GOVERNED ZERO-COPY DATA',
           title: 'Championing governed zero-copy access and bi-directional write ahead of Data Cloud',
-          copy: 'Workday’s core platform was tightly governed and resisted bolt-on packaged solutions. Rather than building brittle custom ETL pipelines, I championed exposing Workday’s governed data layer to AWS with zero-copy access and intact permissions and business logic. During my 2024–2025 tenure, I fought bi-directional data write into the AWS SCA ahead of Workday’s September 2025 Rising preview and June 2026 Workday Data Cloud integration with AWS.'
+          copy: 'Workday’s core platform was tightly governed and resisted bolt-on packaged solutions. Rather than building brittle custom ETL pipelines, I championed exposing Workday’s governed data layer to AWS with zero-copy access and intact permissions and business logic. During my 2024–2025 tenure at Workday, I fought bi-directional data write into the AWS SCA ahead of Workday’s September 2025 Rising preview and June 2026 Workday Data Cloud integration with AWS.'
         }
       ],
       attribution:
@@ -1127,13 +1127,31 @@
     });
   }
 
+  function scrollToTarget(targetId) {
+    var behavior = prefersReducedMotion ? 'auto' : 'smooth';
+    if (targetId === 'top') {
+      window.scrollTo({ top: 0, behavior: behavior });
+      return true;
+    }
+    var target = document.getElementById(targetId);
+    if (!target) return false;
+    var headerH = header ? header.getBoundingClientRect().height : 66;
+    var top;
+    if (targetId === 'hammer') {
+      top = Math.max(0, target.getBoundingClientRect().top + window.scrollY - headerH - 8);
+    } else {
+      var anchorEl = target.querySelector('.section-index') || target;
+      top = Math.max(0, anchorEl.getBoundingClientRect().top + window.scrollY - headerH - 18);
+    }
+    window.scrollTo({ top: top, behavior: behavior });
+    return true;
+  }
+
   Array.from(document.querySelectorAll('[data-scroll-to]')).forEach(function (el) {
     el.addEventListener('click', function (e) {
       var targetId = el.getAttribute('data-scroll-to');
-      var target = document.getElementById(targetId);
-      if (target) {
+      if (targetId && scrollToTarget(targetId)) {
         e.preventDefault();
-        target.scrollIntoView({ behavior: prefersReducedMotion ? 'auto' : 'smooth' });
       }
     });
   });
@@ -1323,10 +1341,7 @@
       if (targetSys && SYSTEMS[targetSys]) {
         setArchSystem(targetSys, true);
       }
-      var systemsSection = document.getElementById('systems');
-      if (systemsSection) {
-        systemsSection.scrollIntoView({ behavior: prefersReducedMotion ? 'auto' : 'smooth' });
-      }
+      scrollToTarget('systems');
     });
   });
 

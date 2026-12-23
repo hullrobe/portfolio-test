@@ -7,15 +7,15 @@
   --c-card:#132436;
   --c-code:#0a1626;
 
-  /* Accent — teal ramp */
-  --c-teal-deep:#004a41;
-  --c-teal:#14b8a6;
-  --c-teal-hover:#2dd4bf;
-  --c-teal-light:#5fd8c6;
-  --c-teal-pale:#9ff2e4;
-  --c-teal-ink:#06201c;
-  --c-teal-well:#0f2e2b;
-  --c-teal-well-hover:#15413c;
+  /* Accent — mint-emerald teal ramp (anchored to #59ddac / #68f0bd) */
+  --c-teal-deep:#084736;
+  --c-teal:#59ddac;
+  --c-teal-hover:#68f0bd;
+  --c-teal-light:#68f0bd;
+  --c-teal-pale:#aaf7db;
+  --c-teal-ink:#041c15;
+  --c-teal-well:#0d2d26;
+  --c-teal-well-hover:#123c32;
 
   /* Ink */
   --c-text:#e6eef5;
@@ -28,14 +28,14 @@
   --c-line-soft:rgba(230,238,245,.07);
   --c-line-strong:rgba(230,238,245,.12);
   --c-line-bright:rgba(230,238,245,.18);
-  --c-line-teal:rgba(20,184,166,.35);
+  --c-line-teal:rgba(89,221,172,.36);
 
   /* Accent washes */
-  --c-teal-wash:rgba(20,184,166,.14);
-  --c-teal-ring:rgba(20,184,166,.22);
-  --c-teal-glow:rgba(20,184,166,.13);
-  --c-teal-glow-far:rgba(95,216,198,.06);
-  --c-selection:rgba(20,184,166,.40);
+  --c-teal-wash:rgba(89,221,172,.12);
+  --c-teal-ring:rgba(89,221,172,.22);
+  --c-teal-glow:rgba(89,221,172,.10);
+  --c-teal-glow-far:rgba(104,240,189,.05);
+  --c-selection:rgba(89,221,172,.30);
 
   /* Glass fill stops */
   --c-glass-a:rgba(19,36,54,.66);

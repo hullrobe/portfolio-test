@@ -637,16 +637,35 @@ summary {
 
 .spec-arrow {
   flex: none;
+  display: inline-flex;
+  align-items: center;
+}
+
+.spec-jump {
+  flex: none;
+  white-space: nowrap;
   font-family: var(--font-mono);
-  font-size: 13px;
-  color: var(--c-teal-light);
+  font-size: 10.5px;
+  letter-spacing: var(--track-data);
+  text-transform: uppercase;
+  color: var(--text-muted);
   transition:
     transform var(--t-micro) var(--ease-out-expo),
     color var(--t-micro) var(--ease-out-expo);
 }
 
-.spec-row--action:hover .spec-arrow {
-  transform: translateX(4px);
+.spec-jump--right {
+  font-size: 13px;
+  color: var(--c-teal-light);
+}
+
+.spec-row--action:hover .spec-jump {
+  transform: translateY(2px);
+  color: var(--c-teal-pale);
+}
+
+.spec-row--action:hover .spec-jump--right {
+  transform: translateX(3px);
   color: var(--c-teal-pale);
 }
 
@@ -2629,14 +2648,27 @@ dialog.contact-modal {
 
 @media (max-width: 680px) {
   :root {
-    --gutter: 20px;
-    --card-pad: 20px;
-    --section-gap: 76px;
+    --gutter: 16px;
+    --card-pad: 18px;
+    --section-gap: 72px;
   }
 
+  html {
+    scroll-padding-top: 96px;
+  }
+
+  /* 1. Compact sticky header (~88px instead of 112px) */
   .site-header__inner {
-    padding: 8px 16px;
-    gap: 4px 10px;
+    padding: 6px 16px 2px;
+    gap: 2px 10px;
+  }
+
+  .brand-cluster {
+    min-height: 38px;
+  }
+
+  .brand-wordmark {
+    font-size: 17px;
   }
 
   .brand-sep,
@@ -2654,12 +2686,15 @@ dialog.contact-modal {
     flex-wrap: nowrap;
     justify-content: space-between;
     overflow-x: auto;
-    gap: 4px 10px;
+    gap: 4px 8px;
     border-top: 1px solid var(--border-hairline);
-    padding-top: 2px;
+    padding-top: 0;
   }
 
   .primary-nav .nav-link {
+    min-width: 44px;
+    min-height: 40px;
+    padding: 4px 2px;
     font-size: 13px;
   }
 
@@ -2668,9 +2703,20 @@ dialog.contact-modal {
     margin-left: auto;
   }
 
+  .header-cta-group .btn--md {
+    min-height: 38px;
+    padding: 6px 14px;
+    font-size: 13px;
+  }
+
+  /* 2. Hero & Spec sheet breathing */
   .hero-section {
-    padding: 22px var(--gutter) 44px;
+    padding: 24px var(--gutter) 32px;
     min-height: auto;
+  }
+
+  .hero-stage {
+    gap: 28px;
   }
 
   .hammer-section {
@@ -2681,20 +2727,31 @@ dialog.contact-modal {
     padding: 14px 16px;
   }
 
-  .spec-sheet__head,
-  .spec-row {
-    padding-left: 16px;
-    padding-right: 16px;
+  .spec-sheet__head {
+    flex-wrap: wrap;
+    gap: 4px 10px;
+    padding: 12px 16px;
   }
 
   .spec-row {
     flex-direction: column;
     align-items: flex-start;
-    gap: 4px;
+    padding: 12px 16px;
+    gap: 5px;
   }
 
   .spec-row--status {
     align-items: flex-start;
+  }
+
+  .spec-row--status .status-pill {
+    border-radius: var(--radius-md);
+    padding: 8px 12px;
+    align-items: flex-start;
+  }
+
+  .spec-row--status .status-dot {
+    margin-top: 6px;
   }
 
   .spec-key {
@@ -2703,63 +2760,130 @@ dialog.contact-modal {
 
   .spec-val {
     width: 100%;
+    align-items: flex-end;
+    gap: 8px;
+  }
+
+  .spec-jump {
+    font-size: 10px;
+  }
+
+  /* 3. Single-column 1-line arch tabs + balanced KPIs */
+  .arch-tabs {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .arch-tab {
+    min-height: 46px;
+    padding: 11px 14px;
   }
 
   .arch-kpi-strip {
-    grid-template-columns: 1fr;
-    gap: 12px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px 12px;
   }
 
+  .arch-kpi-strip .metric-stat:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+
+  /* 4. Legible pannable SVG + wrapped non-clipped node pills */
   .arch-stage {
-    padding: 10px;
+    padding: 12px;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .arch-svg {
+    min-width: 600px;
   }
 
   .arch-node-pills {
-    flex-wrap: nowrap;
-    overflow-x: auto;
-    padding-bottom: 4px;
+    flex-wrap: wrap;
+    overflow-x: visible;
+    padding-bottom: 0;
+    gap: 8px;
   }
 
-  .eval-suite__header,
-  .eval-meta-cell {
-    padding-left: 16px;
-    padding-right: 16px;
+  .arch-node-pill {
+    min-height: 40px;
+    padding: 7px 12px;
   }
 
-  .eval-trigger {
-    grid-template-columns: 36px minmax(0, 1fr);
+  .arch-inspector {
+    padding: 14px;
+    gap: 10px;
+  }
+
+  /* 5. Evals: full-width rows & compact 2x2 meta strip */
+  .eval-suite__header {
     padding: 12px 16px;
     gap: 8px 12px;
   }
 
+  .eval-meta-cell {
+    padding: 10px 14px;
+  }
+
+  .eval-trigger {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    padding: 14px 16px;
+    gap: 8px 10px;
+  }
+
+  .eval-id {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
   .eval-case {
-    grid-column: 2;
+    grid-column: 2 / -1;
     grid-row: 1;
   }
 
   .eval-track {
-    grid-column: 2;
+    grid-column: 1 / 3;
     grid-row: 2;
+    justify-self: start;
   }
 
   .eval-status-cluster {
-    grid-column: 2;
+    grid-column: 3;
     grid-row: 2;
     justify-content: flex-end;
     align-self: center;
   }
 
   .eval-observed {
-    grid-column: 2;
+    grid-column: 1 / -1;
     grid-row: 3;
   }
 
+  .eval-detail {
+    padding: 4px 14px 16px;
+    gap: 10px;
+  }
+
+  /* 6. Published headers & row rhythm */
   .proof-featured-card {
     padding: 18px;
   }
 
-  .proof-panel__head,
-  .proof-repo-link,
+  .proof-panel__head {
+    padding: 12px 16px;
+    gap: 4px 12px;
+  }
+
+  .proof-panel__head-link,
+  .proof-panel__meta {
+    min-height: 32px;
+  }
+
+  .proof-repo-link {
+    padding: 15px 16px;
+  }
+
   .proof-panel__note {
     padding-left: 16px;
     padding-right: 16px;
@@ -2767,18 +2891,22 @@ dialog.contact-modal {
 
   .proof-press-link {
     grid-template-columns: 1fr;
-    gap: 4px;
-    padding: 12px 16px;
+    gap: 5px;
+    padding: 13px 16px;
   }
 
   .proof-press-venue {
     text-align: left;
   }
 
-  .closing-panel__inner,
-  .drawer-body,
-  .modal-body {
-    padding: 22px 18px;
+  /* 7. Contact band & Modal */
+  .closing-panel__inner {
+    padding: 20px 16px;
+    gap: 22px;
+  }
+
+  .closing-primary-actions .btn {
+    width: 100%;
   }
 
   .closing-channel-row {
@@ -2802,16 +2930,57 @@ dialog.contact-modal {
     grid-row: 2;
   }
 
+  dialog.contact-modal {
+    width: calc(100vw - 24px);
+    max-height: 92dvh;
+  }
+
+  .modal-body {
+    padding: 20px 16px 24px;
+  }
+
   .closing-btn-row .btn {
     flex: 1 1 100%;
   }
 
+  .closing-btn-row .btn--ghost {
+    flex: 1 1 calc(50% - 5px);
+  }
+
+  /* 8. Full-bleed Case Drawer & compact topbar */
+  dialog.case-drawer {
+    width: 100vw;
+    max-width: 100vw;
+    border-left: none;
+  }
+
   .drawer-topbar {
-    padding: 12px 16px;
+    padding: 10px 16px;
+    gap: 8px 10px;
+  }
+
+  .drawer-breadcrumb {
+    font-size: 10px;
+    line-height: 1.3;
+  }
+
+  .drawer-controls {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .icon-pill-btn {
+    min-height: 38px;
+    padding: 6px 12px;
+    font-size: 10.5px;
+  }
+
+  .drawer-body {
+    padding: 20px 16px 44px;
   }
 }
 
-@media (max-width: 420px) {
+@media (max-width: 350px) {
   .eval-meta-strip {
     grid-template-columns: 1fr;
   }
